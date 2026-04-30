@@ -1,0 +1,22 @@
+{
+  "title": "Harder Better Faster Stronger",
+  "description": "A 128 BPM electro-house sprint anthem — robotic vocals, pumping kick, neon momentum.",
+  "music_prompt": "Electro-house tech-house anthem, French-touch lineage feel, 2024 production with 2001 spirit, 128 BPM, F minor. Tight sub-heavy four-on-the-floor kick, layered closed and open hi-hats syncopated, resonant sawtooth bass with filter cutoff sweeps, vocoder-processed pitch-shifted robotic vocal repeating the mantra harder better faster stronger, metallic square-wave pad with evolving filter envelope, tight clap on 2 and 4 with 16th ghost notes, heavy sidechain pumping all elements to the kick, laser zap transitions. [Intro 0:00-0:15] synth stab + filter rise [Verse 1 0:15-0:45] robotic vocal loop + kick [Pre-Chorus 0:45-1:00] tension build, snare roll [Chorus 1:00-1:30] full drop layered vocoder vocals [Verse 2 1:30-2:00] filtered synth variation [Pre-Chorus 2:00-2:15] [Chorus 2:15-2:45] [Breakdown 2:45-3:05] vocoder vocal solo into silence, explosive re-entry [Final Chorus 3:05-3:35] double-time hi-hats [Outro 3:35-3:50] fade synth stab. Master bus glued, punchy mastering, club-ready loudness.",
+  "cover_prompt": "Square album cover, 1024x1024, hyper-detailed neon chrome aesthetic. Two robotic figures rendered in liquid mercury chrome with magenta and cyan rim lighting, standing in a dark void with floor reflections. Vaporwave grid horizon line, glowing magenta laser beams cutting through fog. Aesthetic of late 90s French electronic record sleeves crossed with a 2024 cyberpunk fashion editorial. Hasselblad medium-format film grain, deep blacks, magenta + cyan duotone accents on the chrome surfaces. No text, no logos, no faces visible (helmets only — visors fully reflective), no watermarks, square format, high contrast for legibility under overlay text. Clean upper third and lower third for typography composite.",
+  "tags": {
+    "genre": "electro-house / tech-house",
+    "tempo": "128 BPM",
+    "key": "F minor",
+    "vocals": "robotic vocoder, pitch-shifted, mantra refrain"
+  },
+  "interpretation": {
+    "mood": "neon",
+    "palette": {
+      "bg": "#0a0a0a",
+      "glow": "#ff00ff66",
+      "accent": "#ff00ff",
+      "accent_soft": "#6c066c"
+    },
+    "accent_symbol": "✦"
+  }
+}
